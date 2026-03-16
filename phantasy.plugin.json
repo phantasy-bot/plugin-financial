@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-financial",
+  "version": "2.0.0",
+  "description": "Financial analytics and revenue tracking plugin for Phantasy businesses.",
+  "displayName": "Financial",
+  "workspace": "business",
+  "extensionKind": "capability",
+  "adminSurface": {
+    "tabId": "financial",
+    "label": "Financial",
+    "section": "business",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "finance",
+      "revenue",
+      "analytics",
+      "business"
+    ]
+  }
+}

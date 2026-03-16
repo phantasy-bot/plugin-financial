@@ -1,0 +1,99 @@
+{
+  "name": "@phantasy/plugin-financial",
+  "version": "2.0.0",
+  "private": false,
+  "description": "Financial analytics and revenue tracking plugin for Phantasy businesses.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "phantasy.plugin.json"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "finance",
+    "revenue",
+    "analytics",
+    "business"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phantasy-bot/plugin-financial"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://github.com/phantasy-bot/plugin-financial",
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@phantasy/agent": "^2.0.0"
+  },
+  "dependencies": {
+    "@phantasy/plugin-kalshi": "^2.0.0",
+    "@phantasy/plugin-polymarket": "^2.0.0",
+    "@phantasy/plugin-wallet": "^2.0.0",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.9.2"
+  },
+  "phantasy": {
+    "displayName": "Financial",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "revenue",
+      "analytics",
+      "business"
+    ],
+    "workspace": "business",
+    "extensionKind": "capability",
+    "permissions": [
+      "internet"
+    ],
+    "pluginDependencies": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "financial",
+      "label": "Financial",
+      "section": "business",
+      "workspace": "business",
+      "kind": "generic",
+      "keywords": [
+        "finance",
+        "revenue",
+        "analytics",
+        "business"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "plugin-financial",
+  "packageName": "@phantasy/plugin-financial",
+  "displayName": "Financial",
+  "description": "Financial analytics and revenue tracking plugin for Phantasy businesses.",
+  "workspace": "business",
+  "extensionKind": "capability",
+  "category": "finance",
+  "tags": [
+    "finance",
+    "revenue",
+    "analytics",
+    "business"
+  ],
+  "permissions": [
+    "internet"
+  ],
+  "dependencies": [],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-financial",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "source-extract",
+  "phase": "source-extracted",
+  "repoExists": true,
+  "npmPublished": false,
+  "sourceExtract": {
+    "packageDependencies": {
+      "@phantasy/plugin-kalshi": "^2.0.0",
+      "@phantasy/plugin-polymarket": "^2.0.0",
+      "@phantasy/plugin-wallet": "^2.0.0",
+      "pg": "8.16.3"
+    },
+    "files": [
+      {
+        "sourcePath": "src/plugins/financial/index.ts",
+        "targetPath": "src/index.ts"
+      },
+      {
+        "sourcePath": "src/plugins/financial/financial-plugin.ts",
+        "targetPath": "src/financial-plugin.ts"
+      },
+      {
+        "sourcePath": "src/plugins/financial/financial-routes.ts",
+        "targetPath": "src/financial-routes.ts"
+      },
+      {
+        "sourcePath": "src/plugins/financial/runtime/financial-service.ts",
+        "targetPath": "src/runtime/financial-service.ts"
+      },
+      {
+        "sourcePath": "src/plugins/financial/runtime/persisted-revenue-tracker.ts",
+        "targetPath": "src/runtime/persisted-revenue-tracker.ts"
+      }
+    ],
+    "replacements": [
+      {
+        "from": "import { BasePlugin, type PluginTool } from \"@/plugins/base-plugin\";",
+        "to": "import { BasePlugin, type PluginTool } from \"@phantasy/agent/plugins\";"
+      },
+      {
+        "from": "\"@/plugin-runtime\"",
+        "to": "\"@phantasy/agent/plugin-runtime\""
+      },
+      {
+        "from": "\"@/plugin-wallet\"",
+        "to": "\"@phantasy/plugin-wallet\""
+      },
+      {
+        "from": "\"@/plugin-kalshi\"",
+        "to": "\"@phantasy/plugin-kalshi\""
+      },
+      {
+        "from": "\"@/plugin-polymarket\"",
+        "to": "\"@phantasy/plugin-polymarket\""
+      }
+    ]
+  },
+  "phantasy": {
+    "displayName": "Financial",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "revenue",
+      "analytics",
+      "business"
+    ],
+    "workspace": "business",
+    "extensionKind": "capability",
+    "permissions": [
+      "internet"
+    ],
+    "pluginDependencies": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "financial",
+      "label": "Financial",
+      "section": "business",
+      "workspace": "business",
+      "kind": "generic",
+      "keywords": [
+        "finance",
+        "revenue",
+        "analytics",
+        "business"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-16T02:21:48.803Z"
+}
