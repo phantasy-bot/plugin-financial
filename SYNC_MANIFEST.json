@@ -62,15 +62,15 @@
         "to": "\"@phantasy/agent/plugin-runtime\""
       },
       {
-        "from": "\"@/plugin-wallet\"",
+        "from": "\"@/plugins/wallet\"",
         "to": "\"@phantasy/plugin-wallet\""
       },
       {
-        "from": "\"@/plugin-kalshi\"",
+        "from": "\"@/plugins/kalshi\"",
         "to": "\"@phantasy/plugin-kalshi\""
       },
       {
-        "from": "\"@/plugin-polymarket\"",
+        "from": "\"@/plugins/polymarket\"",
         "to": "\"@phantasy/plugin-polymarket\""
       }
     ]
@@ -117,5 +117,5 @@
       }
     }
   },
-  "exportedAt": "2026-03-16T02:22:36.792Z"
+  "exportedAt": "2026-03-21T22:09:30.364Z"
 }

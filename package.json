@@ -1,6 +1,6 @@
 {
   "name": "@phantasy/plugin-financial",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": false,
   "description": "Financial analytics and revenue tracking plugin for Phantasy businesses.",
   "license": "MIT",
@@ -41,7 +41,7 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "@phantasy/agent": "^2.0.0"
+    "@phantasy/agent": "^2.0.1"
   },
   "dependencies": {
     "@phantasy/plugin-kalshi": "^2.0.0",
